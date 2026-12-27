@@ -33,7 +33,18 @@ application configuration, and configuration management.
 
 ## Intermediate Examples (11–20)
 
-Coming soon.
+| Example | Concept | Purpose |
+|---|---|---|
+| 11 | Required variables | Detect missing configuration |
+| 12 | Empty variables | Validate missing and empty values |
+| 13 | Exception handling | Handle invalid configuration types |
+| 14 | Range validation | Validate numerical configuration limits |
+| 15 | Allowed values | Restrict settings to supported options |
+| 16 | Variable expansion | Construct configuration from other variables |
+| 17 | Interpolation control | Read expanded or raw configuration |
+| 18 | find_dotenv() | Automatically locate configuration files |
+| 19 | get_key() | Retrieve individual configuration values |
+| 20 | set_key() | Write configuration values programmatically |
 
 ## Practical Examples (21–30)
 

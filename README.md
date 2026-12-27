@@ -38,3 +38,19 @@ Coming soon.
 ## Practical Examples (21–30)
 
 Coming soon.
+
+## Key Takeaways
+
+- load_dotenv() loads saved configuration settings and credentials
+  from a .env file into the Python process's environment.
+
+- os.getenv() retrieves specific values from that environment.
+
+- Loaded environment variables are available during the lifetime
+  of the Python process.
+
+- .env files should be excluded from Git to prevent accidental exposure of credentials.
+
+- dotenv_values() reads configuration into a dictionary without modifying the application's environment.
+
+- Existing environment variables take priority unless override=True is specified.

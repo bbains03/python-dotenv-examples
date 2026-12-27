@@ -1,0 +1,40 @@
+# Python Dotenv Examples
+
+30 hands-on examples demonstrating environment variables,
+application configuration, and configuration management.
+
+## Getting Started
+
+1. Install uv.
+2. Run `uv sync`.
+3. Copy `.env.example` to `.env` if it does not exist.
+
+## Packages Used
+
+| Package | Purpose |
+|---|---|
+| python-dotenv | Loads and reads environment configuration files. |
+| os | Built-in Python module for accessing operating system environment variables. |
+
+## Beginner Examples (01–10)
+
+| Example | Concept | Purpose |
+|---|---|---|
+| 01 | load_dotenv() | Load environment variables |
+| 02 | Without loading | Understand environment variable availability |
+| 03 | Default values | Provide fallback configuration |
+| 04 | Type conversion | Convert string values into integers |
+| 05 | Boolean configuration | Enable or disable features |
+| 06 | Load status | Check whether configuration loaded |
+| 07 | Custom configuration files | Select a specific environment file |
+| 08 | Configuration precedence | Preserve existing environment variables |
+| 09 | Override | Replace existing environment variables |
+| 10 | dotenv_values() | Read configuration into a dictionary |
+
+## Intermediate Examples (11–20)
+
+Coming soon.
+
+## Practical Examples (21–30)
+
+Coming soon.

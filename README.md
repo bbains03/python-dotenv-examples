@@ -15,6 +15,7 @@ application configuration, and configuration management.
 |---|---|
 | python-dotenv | Loads and reads environment configuration files. |
 | os | Built-in Python module for accessing operating system environment variables. |
+| io | Built-in Python module for working with input, output and file-like objects. |
 
 ## Beginner Examples (01–10)
 
@@ -48,7 +49,18 @@ application configuration, and configuration management.
 
 ## Practical Examples (21–30)
 
-Coming soon.
+| Example | Concept | Purpose |
+|---|---|---|
+| 21 | unset_key() | Remove obsolete configuration values |
+| 22 | Layered configuration | Merge multiple configuration files |
+| 23 | Configuration priority | Prioritize external environment variables |
+| 24 | Reusable modules | Share configuration-loading functions |
+| 25 | Automated validation | Validate multiple required settings |
+| 26 | Environment selection | Select development or production configuration |
+| 27 | Secret validation | Verify credentials without exposing them |
+| 28 | StringIO | Parse configuration from memory |
+| 29 | Assertions | Test expected configuration values |
+| 30 | Application startup | Load, convert and validate application settings |
 
 ## Key Takeaways
 
